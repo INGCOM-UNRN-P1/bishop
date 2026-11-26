@@ -35,14 +35,14 @@ dependencies = [
     # Núcleo común del ecosistema (N-ECO-14): contrato de línea de comandos y textos en español.
     "yutani @ git+https://github.com/INGCOM-UNRN/yutani@6e42d7ab8b89a1084381f8aea0999a498a844f6c",
     # brett es el dueño del layout de structs: `bishop layout` dibuja sus offsets y su relleno (Ola 18).
-    "brett @ git+https://github.com/INGCOM-UNRN-P1/brett@044dfa4526760e14cc3941c5b7a0de1aacd960d3",
+    "brett @ git+https://github.com/INGCOM-UNRN-P1/brett@a5d1c737b35c227bb47cbc41943c8c9174ec52e6",
 ]
 
 [project.optional-dependencies]
 # Herramientas del ecosistema que se usan como biblioteca (N-ECO-01). Referencias git fijadas
 # a commits publicados; sin el extra se usa el camino propio (gcc, sin sandbox de nostromo…).
 ecosistema = [
-    "daedalus @ git+https://github.com/INGCOM-UNRN-P1/daedalus@0d3da518270cea8d6a0dff85d8cec61de2e89fff",
+    "daedalus @ git+https://github.com/INGCOM-UNRN-P1/daedalus@c2c589bce318b0d6d5d6b324fecc20f3b0f2a8ec",
 ]
 
 [project.urls]

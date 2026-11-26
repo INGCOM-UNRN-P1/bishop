@@ -35,12 +35,12 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "brett", git = "https://github.com/INGCOM-UNRN-P1/brett?rev=044dfa4526760e14cc3941c5b7a0de1aacd960d3" },
-    { name = "daedalus", marker = "extra == 'ecosistema'", git = "https://github.com/INGCOM-UNRN-P1/daedalus?rev=0d3da518270cea8d6a0dff85d8cec61de2e89fff" },
+    { name = "brett", git = "https://github.com/INGCOM-UNRN-P1/brett?rev=a5d1c737b35c227bb47cbc41943c8c9174ec52e6" },
+    { name = "daedalus", marker = "extra == 'ecosistema'", git = "https://github.com/INGCOM-UNRN-P1/daedalus?rev=c2c589bce318b0d6d5d6b324fecc20f3b0f2a8ec" },
     { name = "pyyaml", specifier = ">=6.0" },
     { name = "rich", specifier = ">=13.0.0" },
     { name = "typer", specifier = ">=0.9.0" },
-    { name = "yutani", git = "https://github.com/INGCOM-UNRN-P1/yutani?rev=cf49348fae40d264006fe07dee2cc9e88dd9c934" },
+    { name = "yutani", git = "https://github.com/INGCOM-UNRN/yutani?rev=6e42d7ab8b89a1084381f8aea0999a498a844f6c" },
 ]
 provides-extras = ["ecosistema"]
 
@@ -50,7 +50,7 @@ dev = [{ name = "pytest", specifier = ">=7.4.0" }]
 [[package]]
 name = "brett"
 version = "0.2.0"
-source = { git = "https://github.com/INGCOM-UNRN-P1/brett?rev=044dfa4526760e14cc3941c5b7a0de1aacd960d3#044dfa4526760e14cc3941c5b7a0de1aacd960d3" }
+source = { git = "https://github.com/INGCOM-UNRN-P1/brett?rev=a5d1c737b35c227bb47cbc41943c8c9174ec52e6#a5d1c737b35c227bb47cbc41943c8c9174ec52e6" }
 dependencies = [
     { name = "pyyaml" },
     { name = "rich" },
@@ -72,7 +72,7 @@ wheels = [
 [[package]]
 name = "daedalus"
 version = "0.2.0"
-source = { git = "https://github.com/INGCOM-UNRN-P1/daedalus?rev=0d3da518270cea8d6a0dff85d8cec61de2e89fff#0d3da518270cea8d6a0dff85d8cec61de2e89fff" }
+source = { git = "https://github.com/INGCOM-UNRN-P1/daedalus?rev=c2c589bce318b0d6d5d6b324fecc20f3b0f2a8ec#c2c589bce318b0d6d5d6b324fecc20f3b0f2a8ec" }
 dependencies = [
     { name = "rich" },
     { name = "typer" },
@@ -299,7 +299,7 @@ wheels = [
 [[package]]
 name = "yutani"
 version = "0.1.0"
-source = { git = "https://github.com/INGCOM-UNRN-P1/yutani?rev=cf49348fae40d264006fe07dee2cc9e88dd9c934#cf49348fae40d264006fe07dee2cc9e88dd9c934" }
+source = { git = "https://github.com/INGCOM-UNRN/yutani?rev=6e42d7ab8b89a1084381f8aea0999a498a844f6c#6e42d7ab8b89a1084381f8aea0999a498a844f6c" }
 dependencies = [
     { name = "rich" },
     { name = "typer" },
